@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cat-operasional",
+    "slug": "operasional-harian",
+    "title": "Operasional Harian",
+    "shortTitle": "Operasional",
+    "description": "Prosedur buka gerai, alur pelayanan pelanggan, penanganan komplain, dan penutupan shift malam.",
+    "icon": "store",
+    "order": 1
+  },
+  {
+    "id": "cat-resep",
+    "slug": "resep-dan-standar-mutu",
+    "title": "Resep & Standar Mutu",
+    "shortTitle": "Resep & Mutu",
+    "description": "Takaran baku menu andalan, standar suhu susu, kalibrasi espresso, dan kontrol kualitas minuman.",
+    "icon": "coffee",
+    "order": 2
+  },
+  {
+    "id": "cat-peralatan",
+    "slug": "peralatan-dan-perawatan",
+    "title": "Peralatan & Perawatan",
+    "shortTitle": "Peralatan",
+    "description": "Tata letak bar standar, backflush mesin espresso, pembersihan grinder, serta panduan troubleshooting cepat.",
+    "icon": "wrench",
+    "order": 3
+  },
+  {
+    "id": "cat-kasir",
+    "slug": "kasir-stok-dan-mitra",
+    "title": "Kasir, Stok & Kemitraan",
+    "shortTitle": "Kasir & Stok",
+    "description": "Rekonsiliasi kasir POS, pemesanan bahan baku ke gudang pusat, stock opname, dan aturan audit cabang.",
+    "icon": "package",
+    "order": 4
+  }
+]

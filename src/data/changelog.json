@@ -1,0 +1,52 @@
+[
+  {
+    "id": "chg-01",
+    "date": "2026-12-12",
+    "version": "v2.4",
+    "docCode": "SOP-RSP-001",
+    "title": "Penyesuaian gramasi sirup gula aren pada ukuran Large",
+    "summary": "Takaran sirup gula aren ukuran Large diperbarui menjadi 28 ml untuk menjaga keseimbangan rasa manis dengan es batu kristal.",
+    "changeType": "revisi",
+    "href": "/panduan/resep-dan-standar-mutu/standar-resep-kopi-susu-gula-aren"
+  },
+  {
+    "id": "chg-02",
+    "date": "2026-12-05",
+    "version": "v2.2",
+    "docCode": "SOP-OPR-001",
+    "title": "Penambahan verifikasi suhu chiller sebelum gerai buka",
+    "summary": "Barista shift pagi wajib mencatat suhu chiller (2–4°C) dan freezer es batu (-15°C) di logbook digital sebelum transaksi pertama.",
+    "changeType": "pembaruan",
+    "href": "/panduan/operasional-harian/sop-pembukaan-gerai"
+  },
+  {
+    "id": "chg-03",
+    "date": "2026-11-26",
+    "version": "v1.3",
+    "docCode": "SOP-EQP-003",
+    "title": "Panduan troubleshooting tekanan manometer & choking grinder",
+    "summary": "Dokumen baru berisi tabel gejala, penyebab utama, dan langkah penanganan mandiri sebelum membuat tiket teknisi.",
+    "changeType": "dokumen-baru",
+    "href": "/panduan/peralatan-dan-perawatan/troubleshooting-mesin-dan-grinder"
+  },
+  {
+    "id": "chg-04",
+    "date": "2026-11-18",
+    "version": "v1.8",
+    "docCode": "SOP-FIN-001",
+    "title": "Pembaruan batas toleransi selisih kas & bukti setor QRIS",
+    "summary": "Penegasan alur unggah bukti settlement EDC dan batas waktu laporan selisih kas di atas Rp5.000.",
+    "changeType": "revisi",
+    "href": "/panduan/kasir-stok-dan-mitra/tutup-kasir-dan-rekonsiliasi-pos"
+  },
+  {
+    "id": "chg-05",
+    "date": "2026-11-04",
+    "version": "v2.0",
+    "docCode": "SOP-EQP-002",
+    "title": "Jadwal pergantian filter RO & pencatatan TDS mingguan",
+    "summary": "Standar baru rentang TDS air baku 60–100 ppm guna memperpanjang usia boiler mesin espresso cabang.",
+    "changeType": "pembaruan",
+    "href": "/panduan/peralatan-dan-perawatan/perawatan-harian-mesin-espresso"
+  }
+]

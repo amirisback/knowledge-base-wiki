@@ -1,0 +1,868 @@
+[
+  {
+    "id": "art-opr-001",
+    "slug": "sop-pembukaan-gerai",
+    "category": "operasional-harian",
+    "docCode": "SOP-OPR-001",
+    "title": "SOP Pembukaan Gerai (Shift Pagi)",
+    "summary": "Langkah standar persiapan area bar, pengecekan suhu chiller, pemanasan mesin espresso, dan verifikasi kasir sebelum transaksi pertama.",
+    "version": "v2.2",
+    "updatedAt": "2026-12-05",
+    "readMinutes": 5,
+    "owner": "Tim Operasional Pusat",
+    "popular": true,
+    "keywords": [
+      "opening",
+      "buka gerai",
+      "shift pagi",
+      "chiller",
+      "persiapan",
+      "modal kasir"
+    ],
+    "sections": [
+      {
+        "id": "jadwal-dan-tujuan",
+        "heading": "Jadwal & Tujuan Persiapan",
+        "paragraphs": [
+          "Persiapan pembukaan gerai wajib dimulai 30 menit sebelum jam operasional resmi (standar 07:00 WIB untuk gerai yang buka pukul 07:30 WIB). Keterlambatan pemanasan mesin espresso menyebabkan ekstraksi shot pertama menjadi asam dan tidak stabil.",
+          "Shift leader bertanggung jawab memastikan seluruh checklist keamanan, kebersihan, dan ketersediaan bahan baku sudah terverifikasi di logbook harian sebelum membuka pintu atau mengaktifkan status 'Buka' di aplikasi pesan-antar."
+        ],
+        "callout": {
+          "tone": "info",
+          "title": "Batas Aktivasi Layanan Online",
+          "body": "Status gerai di GoFood, GrabFood, dan ShopeeFood baru boleh diaktifkan setelah kalibrasi espresso selesai dan stok es batu terisi minimal 70% dari kapasitas bin."
+        }
+      },
+      {
+        "id": "tahapan-opening",
+        "heading": "Langkah Pembukaan Gerai",
+        "paragraphs": [
+          "Jalankan urutan berikut secara berurutan agar mesin sempat mencapai suhu kerja ideal sambil tim menyiapkan area depan:"
+        ],
+        "steps": [
+          {
+            "title": "Inspeksi Keamanan & Kelistrikan",
+            "detail": "Nyalakan panel MCB utama, lampu bar, AC, dan signage depan. Periksa tidak ada bau gas, kebocoran selang air RO, maupun sisa genangan di bawah sink.",
+            "duration": "3 menit"
+          },
+          {
+            "title": "Pemanasan Mesin Espresso & Purging Awal",
+            "detail": "Nyalakan mesin espresso dan tunggu indikator suhu boiler stabil di 92–94°C dengan tekanan 9 bar. Tekan tombol flush selama 5 detik pada setiap group head untuk membuang air sisa semalam.",
+            "duration": "10 menit"
+          },
+          {
+            "title": "Verifikasi Suhu Chiller & Bahan Baku",
+            "detail": "Catat angka termometer chiller susu (wajib 2–4°C) dan freezer es batu (-15°C). Susun susu UHT dan sirup berdasarkan label FIFO yang sudah dibuka kemarin.",
+            "duration": "5 menit"
+          },
+          {
+            "title": "Kalibrasi Espresso & Tes Rasa",
+            "detail": "Lakukan minimal dua kali tarik shot kalibrasi menggunakan takaran 18g biji kopi menuju hasil 36g dalam 25–29 detik. Cicipi keseimbangan rasa sebelum melayani pelanggan.",
+            "duration": "7 menit"
+          },
+          {
+            "title": "Aktivasi POS & Modal Kembalian",
+            "detail": "Hitung modal awal kasir sebesar Rp300.000 bersama saksi shift pagi, cetak kertas uji printer thermal, lalu buka shift baru di aplikasi POS.",
+            "duration": "5 menit"
+          }
+        ]
+      },
+      {
+        "id": "batas-suhu-dan-standar",
+        "heading": "Parameter Kesiapan Buka Gerai",
+        "paragraphs": [
+          "Gunakan tabel acuan ini sebelum membuka akses antrean pelanggan. Jika salah satu parameter berada di luar rentang aman, segera tindak lanjuti atau laporkan ke Area Manager."
+        ],
+        "table": {
+          "caption": "Standar parameter teknis pembukaan gerai",
+          "headers": [
+            "Parameter",
+            "Rentang Aman",
+            "Tindakan Jika Tidak Sesuai"
+          ],
+          "rows": [
+            [
+              "Suhu boiler espresso",
+              "92°C – 94°C",
+              "Tunggu pemanasan tambahan 5 menit; cek MCB 20A"
+            ],
+            [
+              "Suhu chiller susu",
+              "2°C – 4°C",
+              "Jangan gunakan susu jika suhu > 8°C selama > 2 jam"
+            ],
+            [
+              "Stok es batu kristal",
+              "≥ 70% ice bin",
+              "Pesan pengiriman darurat ke pemasok es terdaftar"
+            ],
+            [
+              "Modal awal kasir",
+              "Rp300.000",
+              "Catat selisih dan lapor shift leader malam sebelumnya"
+            ]
+          ]
+        },
+        "callout": {
+          "tone": "warning",
+          "title": "Dilarang Membuka Gerai dengan Susu Basi",
+          "body": "Jika chiller sempat mati semalaman dan suhu di atas 10°C, buang seluruh susu yang sudah terbuka dan catat di kolom Waste aplikasi POS."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-opr-002",
+    "slug": "sop-penutupan-shift-malam",
+    "category": "operasional-harian",
+    "docCode": "SOP-OPR-002",
+    "title": "SOP Penutupan Shift Malam (Closing)",
+    "summary": "Prosedur pembersihan bar menyeluruh, backflush kimia harian, penarikan Z-Report kasir, dan pengamanan gerai setelah jam tutup.",
+    "version": "v2.1",
+    "updatedAt": "2026-11-29",
+    "readMinutes": 6,
+    "owner": "Tim Operasional Pusat",
+    "popular": true,
+    "keywords": [
+      "closing",
+      "tutup gerai",
+      "shift malam",
+      "backflush",
+      "z-report",
+      "sanitasi"
+    ],
+    "sections": [
+      {
+        "id": "persiapan-closing",
+        "heading": "Persiapan 30 Menit Sebelum Tutup",
+        "paragraphs": [
+          "Tutup layanan pemesanan online 15 menit sebelum jam tutup gerai agar seluruh pesanan terakhir dapat diselesaikan tanpa terburu-buru. Jangan menolak pelanggan walk-in sebelum jam tutup resmi berakhir.",
+          "Mulai bersihkan alat sekunder seperti blender dan pitcher cadangan sambil tetap menyisakan satu group head aktif untuk pesanan akhir."
+        ]
+      },
+      {
+        "id": "prosedur-closing",
+        "heading": "Langkah Penutupan Lengkap",
+        "paragraphs": [
+          "Seluruh tugas berikut wajib diselesaikan bersama oleh barista dan kasir shift malam:"
+        ],
+        "steps": [
+          {
+            "title": "Tutup Layanan Online & Cetak Pesanan Terakhir",
+            "detail": "Ubah status toko di seluruh aplikasi delivery menjadi Tutup. Pastikan tidak ada pesanan menggantung di layar tablet POS."
+          },
+          {
+            "title": "Backflush Kimia Mesin Espresso",
+            "detail": "Pasang blind basket dengan 1 sendok teh (3–5g) deterjen espresso, jalankan siklus backflush 5x @10 detik, lalu bilas dengan air bersih hingga busa hilang sepenuhnya."
+          },
+          {
+            "title": "Kosongkan Hopper & Bersihkan Grinder",
+            "detail": "Tutup sekat hopper, buang sisa bubuk pada chute menggunakan kuas kering, dan simpan sisa biji kopi dalam wadah kedap udara."
+          },
+          {
+            "title": "Sanitasi Area Basah & Saluran Air",
+            "detail": "Buang ampas knock box, bilas sink dengan air panas, dan siram floor drain dengan cairan pembersih anti-lemak agar tidak memicu bau dan hama."
+          },
+          {
+            "title": "Rekonsiliasi Kasir & Penyimpanan Kas",
+            "detail": "Hitung uang fisik, cetak Z-Report, cocokkan settlement QRIS/EDC, dan masukkan uang setoran ke brankas tersegel."
+          }
+        ],
+        "callout": {
+          "tone": "tip",
+          "title": "Hemat Waktu Shift Pagi",
+          "body": "Susun cup, tutup lid, dan sedotan ke rak dispenser saat closing agar barista pagi dapat langsung fokus pada kalibrasi espresso."
+        }
+      },
+      {
+        "id": "keamanan-akhir",
+        "heading": "Checklist Keamanan Sebelum Mengunci Pintu",
+        "paragraphs": [
+          "Lakukan pengecekan visual bersama sebelum meninggalkan area gerai:"
+        ],
+        "bullets": [
+          "Mesin espresso, grinder, blender, dan cup sealer dalam posisi OFF (chiller & freezer tetap ON).",
+          "Keran suplai air mesin espresso dan selang rinser sudah tertutup rapat.",
+          "Seluruh tempat sampah telah diikat dan dibuang ke titik pembuangan gedung.",
+          "Rolling door, gembok utama, dan lampu malam sudah aktif sesuai ketentuan lokasi."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "art-opr-003",
+    "slug": "penanganan-komplain-pelanggan",
+    "category": "operasional-harian",
+    "docCode": "SOP-OPR-003",
+    "title": "Penanganan Komplain & Prosedur Remake",
+    "summary": "Panduan komunikasi empati saat menerima keluhan rasa, salah pesanan, atau minuman tumpah pada pengiriman online.",
+    "version": "v1.6",
+    "updatedAt": "2026-10-18",
+    "readMinutes": 4,
+    "owner": "Tim Layanan Mitra",
+    "popular": false,
+    "keywords": [
+      "komplain",
+      "remake",
+      "refund",
+      "keluhan",
+      "pelanggan",
+      "tumpah"
+    ],
+    "sections": [
+      {
+        "id": "prinsip-utama",
+        "heading": "Prinsip Komunikasi 3L",
+        "paragraphs": [
+          "Seluruh kru gerai KopiKini menerapkan prinsip 3L: Listen (dengarkan penuh tanpa menyela), Lower Voice (gunakan nada tenang dan ramah), dan Look for Solution (berikan solusi konkret saat itu juga).",
+          "Tujuan utama kita bukan mencari pihak yang salah, melainkan memulihkan kepercayaan pelanggan agar tetap kembali berbelanja di cabang Anda."
+        ],
+        "callout": {
+          "tone": "info",
+          "title": "Batas Kewenangan Shift Leader",
+          "body": "Shift leader berwenang menyetujui remake minuman gratis hingga 2 cup per transaksi atau refund maksimal Rp50.000 tanpa perlu menunggu persetujuan Area Manager."
+        }
+      },
+      {
+        "id": "skenario-umum",
+        "heading": "Matriks Penanganan Skenario Komplain",
+        "paragraphs": [
+          "Gunakan panduan berikut agar respons kru konsisten di seluruh gerai:"
+        ],
+        "table": {
+          "caption": "Tindakan standar berdasarkan jenis keluhan",
+          "headers": ["Jenis Keluhan", "Tindakan Segera", "Pencatatan POS"],
+          "rows": [
+            [
+              "Rasa terlalu manis / pahit",
+              "Minta maaf dan buat ulang sesuai preferensi pelanggan",
+              "Input 'Remake - Taste'"
+            ],
+            [
+              "Salah menu atau ukuran",
+              "Ganti dengan menu benar; cup salah ditarik kembali",
+              "Input 'Remake - Wrong Order'"
+            ],
+            [
+              "Tumpah saat kurir online",
+              "Arahkan pelanggan klaim asuransi aplikasi; bantu kirim bukti segel foto",
+              "Catat ID order di logbook"
+            ],
+            [
+              "Benda asing dalam minuman",
+              "Amankan cup sebagai bukti, refund 100%, lapor Area Manager segera",
+              "Wajib tiket CS prioritas tinggi"
+            ]
+          ]
+        },
+        "callout": {
+          "tone": "warning",
+          "title": "Wajib Melaporkan Insiden Keamanan Pangan",
+          "body": "Setiap komplain terkait benda asing atau dugaan basi wajib dilaporkan ke tim Kualitas Pusat maksimal 1 jam setelah kejadian beserta foto batch bahan baku."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-rsp-001",
+    "slug": "standar-resep-kopi-susu-gula-aren",
+    "category": "resep-dan-standar-mutu",
+    "docCode": "SOP-RSP-001",
+    "title": "Standar Resep Kopi Susu Gula Aren",
+    "summary": "Takaran baku ukuran Regular dan Large, urutan penuangan, serta standar rasa untuk menu terlaris KopiKini.",
+    "version": "v2.4",
+    "updatedAt": "2026-12-12",
+    "readMinutes": 4,
+    "owner": "Tim R&D Produk",
+    "popular": true,
+    "keywords": [
+      "resep",
+      "gula aren",
+      "kopi susu",
+      "takaran",
+      "gramasi",
+      "regular",
+      "large"
+    ],
+    "sections": [
+      {
+        "id": "spesifikasi-bahan",
+        "heading": "Tabel Takaran Baku (Regular & Large)",
+        "paragraphs": [
+          "Kopi Susu Gula Aren menyumbang lebih dari 45% total transaksi cabang. Seluruh bahan wajib ditimbang menggunakan timbangan digital atau jigger resmi tanpa mengira-ngira.",
+          "Pada revisi v2.4, takaran sirup gula aren ukuran Large disesuaikan menjadi 28 ml agar profil rasa kopi dan manis tetap seimbang hingga es mencair."
+        ],
+        "table": {
+          "caption": "Komposisi resmi Kopi Susu Gula Aren KopiKini",
+          "headers": [
+            "Bahan Baku",
+            "Regular (12 oz)",
+            "Large (16 oz)",
+            "Toleransi"
+          ],
+          "rows": [
+            [
+              "Espresso KopiKini Blend",
+              "36 g (double shot)",
+              "36 g (double shot)",
+              "±2 g"
+            ],
+            ["Sirup Gula Aren Cair", "22 ml", "28 ml", "±1 ml"],
+            ["Susu UHT Full Cream", "110 ml", "145 ml", "±5 ml"],
+            ["Krimer Cair (Evaporated)", "15 ml", "20 ml", "±2 ml"],
+            ["Es Batu Kristal", "120 g", "170 g", "±10 g"]
+          ]
+        }
+      },
+      {
+        "id": "urutan-pembuatan",
+        "heading": "Urutan Penuangan & Penyajian",
+        "paragraphs": [
+          "Ikuti urutan penuangan di bawah ini untuk menghasilkan gradasi visual bersih dan memudahkan proses pencampuran oleh pelanggan:"
+        ],
+        "steps": [
+          {
+            "title": "Tuang Sirup & Krimer",
+            "detail": "Masukkan sirup gula aren dan krimer cair langsung ke dasar cup bersih sesuai ukuran pesanan."
+          },
+          {
+            "title": "Masukkan Es Batu Kristal",
+            "detail": "Timbang es batu kristal menggunakan sendok es standar. Pastikan tidak ada pecahan es terlalu kecil yang mempercepat pencairan."
+          },
+          {
+            "title": "Tuang Susu UHT Dingin",
+            "detail": "Tuangkan susu UHT bersuhu 2–4°C secara perlahan agar lapisan gula aren di bagian bawah tidak langsung tercampur."
+          },
+          {
+            "title": "Tambahkan Espresso & Seal Cup",
+            "detail": "Tuangkan double shot espresso di bagian atas, lalu tutup rapat menggunakan cup sealer pada suhu 170°C dan tempel stiker kode pesanan."
+          }
+        ],
+        "callout": {
+          "tone": "tip",
+          "title": "Gunakan Opsi Kurang Manis yang Konsisten",
+          "body": "Untuk pesanan 'Less Sugar', kurangi sirup gula aren menjadi 14 ml (Regular) atau 18 ml (Large). Untuk 'Extra Sugar', tambahkan +6 ml dari takaran normal."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-rsp-002",
+    "slug": "kalibrasi-espresso-harian",
+    "category": "resep-dan-standar-mutu",
+    "docCode": "SOP-RSP-002",
+    "title": "Kalibrasi Espresso Harian (Dial-In)",
+    "summary": "Cara mengatur kehalusan grinder untuk mencapai rasio ekstraksi 1:2 (18g kopi menjadi 36g espresso dalam 25–29 detik).",
+    "version": "v2.0",
+    "updatedAt": "2026-11-10",
+    "readMinutes": 5,
+    "owner": "Tim R&D Produk",
+    "popular": true,
+    "keywords": [
+      "kalibrasi",
+      "dial-in",
+      "espresso",
+      "grinder",
+      "ekstraksi",
+      "detik",
+      "dosis"
+    ],
+    "sections": [
+      {
+        "id": "resep-ekstraksi",
+        "heading": "Target Parameter Ekstraksi Nasional",
+        "paragraphs": [
+          "Kelembapan udara dan usia roasting biji kopi memengaruhi kecepatan aliran espresso. Kalibrasi wajib dilakukan setiap pagi saat opening serta diulang pukul 14:00 WIB saat pergantian shift."
+        ],
+        "table": {
+          "caption": "Target dial-in biji KopiKini House Blend",
+          "headers": ["Parameter", "Nilai Target", "Catatan"],
+          "rows": [
+            ["Dosis bubuk kopi (Dose)", "18,0 g", "Rentang 17,8 g – 18,2 g"],
+            ["Hasil cairan (Yield)", "36,0 g", "Rasio ekstraksi 1:2"],
+            [
+              "Waktu ekstraksi (Time)",
+              "25 – 29 detik",
+              "Dihitung sejak tombol brew ditekan"
+            ],
+            ["Suhu air brew", "93°C", "Stabil ±1°C"],
+            ["Tekanan ekstraksi", "9 bar", "Pantau jarum manometer pompa"]
+          ]
+        }
+      },
+      {
+        "id": "penyesuaian-grinder",
+        "heading": "Panduan Koreksi Gilingan Grinder",
+        "paragraphs": [
+          "Jangan mengubah dosis bubuk kopi untuk mengejar waktu ekstraksi. Selalu ubah ukuran gilingan (grind size) secara bertahap satu strip setiap kali koreksi:"
+        ],
+        "steps": [
+          {
+            "title": "Jika Waktu < 24 Detik (Under-extracted)",
+            "detail": "Aliran terlalu deras dan rasa cenderung asam tajam. Putar dial grinder ke arah lebih HALUS (finer) satu langkah, buang 10g bubuk lama (purge), lalu ulangi tarik shot."
+          },
+          {
+            "title": "Jika Waktu > 31 Detik (Over-extracted)",
+            "detail": "Aliran menetes lambat dan rasa pahit kering. Putar dial grinder ke arah lebih KASAR (coarser) satu langkah, lakukan purge 10g bubuk, lalu uji kembali."
+          },
+          {
+            "title": "Catat Posisi Dial",
+            "detail": "Tulis angka setting grinder, waktu ekstraksi, dan tanggal pada kartu kalibrasi yang berada di samping grinder."
+          }
+        ],
+        "callout": {
+          "tone": "tip",
+          "title": "Selalu Purge Setelah Mengubah Dial",
+          "body": "Sisa bubuk kopi di ruang chute grinder masih menggunakan ukuran gilingan lama. Buang sekitar 8–10 gram bubuk sebelum melakukan tes ekstraksi baru."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-rsp-003",
+    "slug": "standar-steaming-susu-dan-penyajian-panas",
+    "category": "resep-dan-standar-mutu",
+    "docCode": "SOP-RSP-003",
+    "title": "Standar Steaming Susu & Minuman Panas",
+    "summary": "Teknik menghasilkan microfoam halus bersuhu aman 60–65°C tanpa membuat susu gosong atau pecah.",
+    "version": "v1.4",
+    "updatedAt": "2026-09-22",
+    "readMinutes": 4,
+    "owner": "Tim R&D Produk",
+    "popular": false,
+    "keywords": [
+      "steaming",
+      "susu panas",
+      "microfoam",
+      "latte",
+      "cappuccino",
+      "suhu"
+    ],
+    "sections": [
+      {
+        "id": "target-suhu",
+        "heading": "Standar Suhu & Tekstur Microfoam",
+        "paragraphs": [
+          "Suhu ideal susu steamed berada di rentang 60–65°C. Memanaskan susu di atas 70°C memecah struktur protein susu, merusak rasa manis alami laktosa, dan menimbulkan risiko luka bakar bagi pelanggan.",
+          "Gunakan milk pitcher yang sudah didinginkan dan selalu isi susu tepat di bawah lekukan moncong pitcher untuk memberi ruang ekspansi foam."
+        ],
+        "steps": [
+          {
+            "title": "Purge Steam Wand",
+            "detail": "Buka katup uap selama 2 detik ke lap bersih untuk membuang sisa air kondensasi sebelum masuk ke pitcher."
+          },
+          {
+            "title": "Tahap Aerasi (Stretching)",
+            "detail": "Posisikan ujung nozzle tepat di permukaan susu hingga terdengar suara desis halus (paper tearing) sampai suhu sekitar 37°C."
+          },
+          {
+            "title": "Tahap Pemutaran (Texturing)",
+            "detail": "Turunkan ujung nozzle sedikit lebih dalam untuk menciptakan pusaran vortex rata hingga termometer menunjukkan 62°C, lalu matikan uap."
+          },
+          {
+            "title": "Wipe & Purge Segera",
+            "detail": "Lap nozzle menggunakan kain khusus steam wand yang lembap dan keluarkan uap 1 detik segera setelah pitcher dilepas."
+          }
+        ],
+        "callout": {
+          "tone": "warning",
+          "title": "Pisahkan Kain Lap Steam Wand",
+          "body": "Kain lap steam wand berwarna biru wajib digunakan khusus untuk nozzle uap dan direndam larutan sanitasi setiap 2 jam. Jangan digunakan untuk mengelap meja."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-eqp-001",
+    "slug": "tata-letak-bar-dan-utilitas",
+    "category": "peralatan-dan-perawatan",
+    "docCode": "SOP-EQP-001",
+    "title": "Tata Letak Bar Standar & Utilitas",
+    "summary": "Acuan ergonomi penempatan mesin espresso, grinder, sink RO, kelistrikan 20A, serta pemisahan konter antrean kurir.",
+    "version": "v1.5",
+    "updatedAt": "2026-10-30",
+    "readMinutes": 5,
+    "owner": "Tim Engineering & Ekspansi",
+    "popular": false,
+    "keywords": [
+      "tata letak",
+      "layout",
+      "bar",
+      "listrik",
+      "mcb",
+      "ro",
+      "express"
+    ],
+    "sections": [
+      {
+        "id": "skema-bar",
+        "heading": "Skema Zona Bar Express (3×4 Meter)",
+        "paragraphs": [
+          "Tata letak yang konsisten memangkas pergerakan barista hingga 30% saat jam sibuk. Zona produksi panas (espresso & grinder) harus dipisahkan dari zona basah (sink & es batu) guna menjaga umur komponen elektrik.",
+          "Pastikan koridor kerja barista memiliki lebar bersih minimal 100 cm agar dua kru dapat berpapasan dengan aman sambil membawa minuman panas."
+        ],
+        "image": {
+          "src": "/images/equipment-layout.svg",
+          "alt": "Skema tata letak bar standar KopiKini tipe Express 3x4 meter",
+          "caption": "Gambar 1. Denah zona produksi belakang, koridor barista 100 cm, dan front counter terpisah.",
+          "width": 840,
+          "height": 320
+        }
+      },
+      {
+        "id": "spesifikasi-utilitas",
+        "heading": "Persyaratan Daya Listrik & Plambing",
+        "paragraphs": [
+          "Sebelum teknisi pusat melakukan instalasi mesin, kontraktor gerai wajib memastikan seluruh titik daya dan air memenuhi spesifikasi berikut:"
+        ],
+        "table": {
+          "caption": "Spesifikasi utilitas minimum cabang KopiKini",
+          "headers": ["Komponen", "Spesifikasi Minimum", "Catatan Instalasi"],
+          "rows": [
+            [
+              "Jalur mesin espresso",
+              "MCB khusus 20A / 3.500 W",
+              "Wajib kabel grounding terhubung baik"
+            ],
+            [
+              "Chiller & freezer es",
+              "MCB terpisah 10A",
+              "Tidak boleh berbagi stop kontak dengan blender"
+            ],
+            [
+              "Suplai air bersih",
+              "Pipa 1/2 inci + filter RO",
+              "Tekanan air masuk 2–4 bar"
+            ],
+            [
+              "Drainase sink & espresso",
+              "Pipa PVC 2 inci miring",
+              "Hindari sambungan sudut 90° tajam"
+            ]
+          ]
+        },
+        "callout": {
+          "tone": "warning",
+          "title": "Hindari Kabel Roll / Extension",
+          "body": "Mesin espresso dan cup sealer dilarang keras dihubungkan melalui stop kontak cabang atau kabel roll karena berisiko overheat dan membatalkan garansi mesin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-eqp-002",
+    "slug": "perawatan-harian-mesin-espresso",
+    "category": "peralatan-dan-perawatan",
+    "docCode": "SOP-EQP-002",
+    "title": "Perawatan Harian Mesin Espresso & Filter RO",
+    "summary": "Jadwal pembersihan group head, backflush deterjen, perawatan steam wand, serta standar pergantian filter air RO.",
+    "version": "v2.0",
+    "updatedAt": "2026-11-04",
+    "readMinutes": 5,
+    "owner": "Tim Engineering & Ekspansi",
+    "popular": true,
+    "keywords": [
+      "perawatan",
+      "mesin espresso",
+      "backflush",
+      "filter ro",
+      "tds",
+      "group head"
+    ],
+    "sections": [
+      {
+        "id": "jadwal-pembersihan",
+        "heading": "Jadwal Pembersihan Rutin",
+        "paragraphs": [
+          "Kerak minyak kopi dan kalsium air adalah penyebab lebih dari 80% kerusakan mesin espresso cabang. Disiplin pembersihan harian jauh lebih murah dibandingkan perbaikan boiler atau penggantian solenoid valve."
+        ],
+        "table": {
+          "caption": "Matriks jadwal perawatan mesin cabang",
+          "headers": ["Aktivitas", "Frekuensi", "Bahan Pembersih"],
+          "rows": [
+            [
+              "Backflush air bersih (blind filter)",
+              "Setiap 4 jam operasional",
+              "Air panas mesin"
+            ],
+            [
+              "Backflush kimia & rendam portafilter",
+              "Setiap closing harian",
+              "Deterjen espresso 3–5 g"
+            ],
+            [
+              "Pembersihan gasket group head",
+              "Setiap closing harian",
+              "Kuas lengkung nylon"
+            ],
+            [
+              "Cek TDS air hasil filter RO",
+              "Mingguan (setiap Senin)",
+              "TDS meter digital"
+            ],
+            [
+              "Ganti cartridge sedimen / karbon RO",
+              "3 bulan / 6 bulan",
+              "Sparepart resmi pusat"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "standar-air-ro",
+        "heading": "Pengujian Kualitas Air Baku (TDS)",
+        "paragraphs": [
+          "Nilai TDS (Total Dissolved Solids) yang ideal untuk espresso berada di rentang 60–100 ppm. Air terlalu keras (> 150 ppm) mempercepat kerak kapur di boiler, sementara air terlalu murni (< 30 ppm) membuat rasa kopi datar dan berpotensi memicu korosi pipa."
+        ],
+        "callout": {
+          "tone": "info",
+          "title": "Cara Melaporkan Hasil TDS Abnormal",
+          "body": "Jika hasil pengujian berada di bawah 40 ppm atau di atas 120 ppm setelah pembilasan 5 menit, segera kirim foto angka TDS meter melalui halaman Eskalasi Bantuan CS."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-eqp-003",
+    "slug": "troubleshooting-mesin-dan-grinder",
+    "category": "peralatan-dan-perawatan",
+    "docCode": "SOP-EQP-003",
+    "title": "Troubleshooting Cepat Mesin & Grinder",
+    "summary": "Daftar gejala kendala peralatan yang paling sering terjadi beserta langkah penanganan mandiri sebelum memanggil teknisi.",
+    "version": "v1.3",
+    "updatedAt": "2026-11-26",
+    "readMinutes": 5,
+    "owner": "Tim Engineering & Ekspansi",
+    "popular": false,
+    "keywords": [
+      "troubleshooting",
+      "rusak",
+      "grinder macet",
+      "tekanan tinggi",
+      "choking",
+      "bocor"
+    ],
+    "sections": [
+      {
+        "id": "matriks-gejala",
+        "heading": "Panduan Diagnosis Cepat",
+        "paragraphs": [
+          "Periksa gejala pada tabel berikut terlebih dahulu sebelum mengajukan kunjungan teknisi agar gangguan operasional dapat diatasi dalam hitungan menit."
+        ],
+        "table": {
+          "caption": "Tabel diagnosis kendala mandiri di gerai",
+          "headers": ["Gejala", "Kemungkinan Penyebab", "Langkah Penanganan"],
+          "rows": [
+            [
+              "Espresso hanya menetes",
+              "Gilingan terlalu halus (choking) atau tamping terlalu keras",
+              "Geser dial lebih kasar 1–2 strip dan ulangi shot"
+            ],
+            [
+              "Tekanan manometer > 10 bar",
+              "Kerak di shower screen atau katup OPV macet",
+              "Lepas shower screen, bersihkan kerak, cek tanpa portafilter"
+            ],
+            [
+              "Air bocor di pinggir portafilter",
+              "Gasket kotor atau sudah mengeras",
+              "Sikat alur gasket; jadwalkan ganti jika usia > 6 bulan"
+            ],
+            [
+              "Grinder mendengung tidak berputar",
+              "Biji asing/batu kecil mengganjal burr",
+              "Matikan listrik segera, kosongkan hopper, periksa ruang burr"
+            ],
+            [
+              "Steam wand tidak ada tenaga",
+              "Ujung nozzle tersumbat kerak susu",
+              "Rendam nozzle dalam pembersih susu 15 menit lalu sikat"
+            ]
+          ]
+        },
+        "callout": {
+          "tone": "warning",
+          "title": "Kapan Wajib Mematikan Mesin",
+          "body": "Segera matikan MCB utama mesin apabila tercium bau kabel terbakar, muncul suara mendesis tidak wajar dari dalam bodi mesin, atau terjadi kebocoran air di dekat soket listrik."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-fin-001",
+    "slug": "tutup-kasir-dan-rekonsiliasi-pos",
+    "category": "kasir-stok-dan-mitra",
+    "docCode": "SOP-FIN-001",
+    "title": "Tutup Kasir & Rekonsiliasi POS Harian",
+    "summary": "Langkah pencocokan uang tunai, laporan settlement QRIS/EDC, penanganan selisih kas, dan unggah Z-Report ke dashboard mitra.",
+    "version": "v1.8",
+    "updatedAt": "2026-11-18",
+    "readMinutes": 5,
+    "owner": "Tim Keuangan & Audit",
+    "popular": false,
+    "keywords": [
+      "kasir",
+      "pos",
+      "rekonsiliasi",
+      "z-report",
+      "qris",
+      "edc",
+      "selisih kas"
+    ],
+    "sections": [
+      {
+        "id": "alur-rekonsiliasi",
+        "heading": "Urutan Tutup Kasir Tanpa Selisih",
+        "paragraphs": [
+          "Rekonsiliasi dilakukan dua kali sehari pada pergantian shift (14:00 WIB sebagai X-Report) dan saat penutupan gerai (Z-Report). Pastikan tidak ada transaksi 'Open Bill' sebelum menutup sesi kasir."
+        ],
+        "steps": [
+          {
+            "title": "Lakukan Settlement Mesin EDC & QRIS",
+            "detail": "Tekan menu Settlement pada mesin EDC dan pastikan status 'Approved' tercetak rapi. Lampirkan struk settlement bersama laporan shift."
+          },
+          {
+            "title": "Hitung Uang Fisik Tunai (Blind Count)",
+            "detail": "Pisahkan modal tetap Rp300.000 terlebih dahulu. Hitung sisa uang tunai per pecahan dan catat di lembar rekonsiliasi sebelum membuka angka penjualan sistem."
+          },
+          {
+            "title": "Cocokkan dengan Z-Report POS",
+            "detail": "Bandingkan total uang tunai, QRIS, kartu debit, dan transaksi agregator online. Periksa kembali transaksi void atau remake jika terdapat perbedaan."
+          },
+          {
+            "title": "Input Berita Acara Jika Selisih > Rp5.000",
+            "detail": "Tuliskan penyebab dugaan selisih dan ditandatangani kasir serta shift leader sebelum menekan tombol Tutup Shift."
+          }
+        ],
+        "callout": {
+          "tone": "info",
+          "title": "Batas Waktu Setor Tunai",
+          "body": "Uang tunai penjualan akhir pekan dan hari kerja wajib disetorkan ke rekening operasional cabang maksimal H+1 hari kerja pukul 14:00 WIB melalui setor tunai ATM/CDM atau teller."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-fin-002",
+    "slug": "pemesanan-bahan-baku-dan-opname",
+    "category": "kasir-stok-dan-mitra",
+    "docCode": "SOP-FIN-002",
+    "title": "Pemesanan Bahan Baku (PO) & Stock Opname",
+    "summary": "Jadwal pengajuan Purchase Order ke gudang pusat, metode penyimpanan FEFO, serta panduan menghitung buffer stok mingguan.",
+    "version": "v1.9",
+    "updatedAt": "2026-10-25",
+    "readMinutes": 5,
+    "owner": "Tim Supply Chain",
+    "popular": false,
+    "keywords": [
+      "po",
+      "bahan baku",
+      "opname",
+      "stok",
+      "fefo",
+      "gudang",
+      "klaim"
+    ],
+    "sections": [
+      {
+        "id": "jadwal-po",
+        "heading": "Jadwal Pengajuan PO & Pengiriman",
+        "paragraphs": [
+          "Menjaga ketersediaan bahan baku mencegah kehilangan omzet akibat menu habis (out of stock). Hitung rata-rata penjualan 7 hari terakhir ditambah buffer 25% saat menyusun jumlah PO."
+        ],
+        "table": {
+          "caption": "Jadwal cutoff Purchase Order mingguan",
+          "headers": [
+            "Wilayah",
+            "Batas Waktu PO",
+            "Estimasi Tiba",
+            "Minimum Order"
+          ],
+          "rows": [
+            ["Jabodetabek", "Selasa, 15:00 WIB", "Kamis", "Rp2.500.000"],
+            [
+              "Jawa & Bali",
+              "Selasa, 14:00 WIB",
+              "Jumat / Sabtu",
+              "Rp4.000.000"
+            ],
+            ["Luar Pulau", "Senin, 14:00 WIB", "5–7 hari kerja", "Rp6.000.000"]
+          ]
+        }
+      },
+      {
+        "id": "penerimaan-dan-fefo",
+        "heading": "Penerimaan Barang & Prinsip FEFO",
+        "paragraphs": [
+          "Saat barang tiba dari kurir logistik, selalu cocokkan jumlah karton terhadap surat jalan terlebih dahulu. Barang yang memiliki masa kedaluwarsa lebih dekat wajib diletakkan paling depan (First Expired, First Out)."
+        ],
+        "callout": {
+          "tone": "tip",
+          "title": "Formula Cepat Stock Opname Mingguan",
+          "body": "Lakukan opname fisik setiap Minggu malam untuk 5 item utama: biji kopi, susu UHT, sirup gula aren, cup Regular, dan cup Large. Selisih pemakaian vs penjualan POS idealnya di bawah 2%."
+        }
+      }
+    ]
+  },
+  {
+    "id": "art-fin-003",
+    "slug": "kebijakan-audit-dan-kepatuhan-mitra",
+    "category": "kasir-stok-dan-mitra",
+    "docCode": "SOP-FIN-003",
+    "title": "Kebijakan Audit Cabang & Kepatuhan Mitra",
+    "summary": "Ringkasan bobot penilaian mystery shopper, perhitungan royalti bulanan, serta aturan penggunaan aset merek KopiKini.",
+    "version": "v1.7",
+    "updatedAt": "2026-10-08",
+    "readMinutes": 4,
+    "owner": "Tim Keuangan & Audit",
+    "popular": false,
+    "keywords": [
+      "audit",
+      "royalti",
+      "kepatuhan",
+      "mystery shopper",
+      "capa",
+      "promo"
+    ],
+    "sections": [
+      {
+        "id": "bobot-audit",
+        "heading": "Empat Pilar Penilaian Audit Kuartalan",
+        "paragraphs": [
+          "Tim Kualitas Pusat melakukan inspeksi rutin setiap kuartal untuk memastikan seluruh cabang menjaga standar pengalaman pelanggan KopiKini secara seragam."
+        ],
+        "table": {
+          "caption": "Komponen skor audit cabang (skala 0–100)",
+          "headers": ["Pilar Penilaian", "Bobot", "Fokus Pemeriksaan"],
+          "rows": [
+            [
+              "Kualitas Rasa & Kalibrasi",
+              "35%",
+              "Ekstraksi espresso, takaran resep, suhu susu"
+            ],
+            [
+              "Kebersihan & Kerapian Bar",
+              "25%",
+              "Sanitasi sink, tanggal kedaluwarsa, kondisi chiller"
+            ],
+            [
+              "Kecepatan & Layanan",
+              "25%",
+              "SLA penyajian, salam standar, tampilan seragam"
+            ],
+            [
+              "Kepatuhan POS & SOP",
+              "15%",
+              "Laporan Z-Report, kartu TDS, dokumen SOP cetak"
+            ]
+          ]
+        },
+        "callout": {
+          "tone": "info",
+          "title": "Skor Minimum & Tindak Lanjut",
+          "body": "Cabang dengan skor ≥ 85 berhak atas lencana Mitra Prima. Cabang dengan skor di bawah 80 wajib menyelesaikan rencana perbaikan (CAPA) dalam 14 hari kerja bersama Area Manager."
+        }
+      }
+    ]
+  }
+]

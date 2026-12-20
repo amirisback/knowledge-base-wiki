@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Panduan Mitra KopiKini",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -19,8 +19,8 @@
   },
   "nav": {
     "home": "Home",
-    "about": "About",
-    "contact": "Contact",
+    "about": "Guides",
+    "contact": "Support",
     "menu": "Menu",
     "language": "Language"
   },
@@ -31,28 +31,28 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
-    "templates": "Templates",
-    "learning": "Learning Center",
-    "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+    "title": "Panduan Mitra KopiKini",
+    "subtitle": "Official documentation hub, operational SOPs, and partner onboarding.",
+    "description": "Find quick answers about daily outlet operations, recipe standards, machine calibration, and inventory management.",
+    "templates": "Guide Categories",
+    "learning": "Onboarding Checklist",
+    "deployNow": "Start Onboarding",
+    "documentation": "Browse All SOPs"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "Panduan Mitra KopiKini",
+    "description": "Official documentation hub, operational SOPs, FAQs, and onboarding guides for KopiKini franchise partners."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "Sorry, the guide or page you are looking for does not exist or has been moved.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} KopiKini Franchise Operations. All rights reserved.",
+    "madeWith": "Internal partner documentation portal"
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",
@@ -74,5 +74,55 @@
     "errorInvalidNumber": "Please enter a valid positive number.",
     "errorEmptyText": "Text cannot be empty.",
     "success": "Success!"
+  },
+  "wiki": {
+    "brandName": "Panduan Mitra KopiKini",
+    "brandShort": "KopiKini Docs",
+    "navDocs": "Guides & SOP",
+    "navFaq": "FAQ",
+    "navOnboarding": "Onboarding",
+    "navSupport": "Support",
+    "searchPlaceholder": "Search guides, SOP codes, recipes, or FAQs...",
+    "searchTrigger": "Search docs...",
+    "heroEyebrow": "Official Partner Documentation Hub",
+    "heroTitle": "Find outlet SOPs & guides faster.",
+    "heroSubtitle": "Complete reference for opening an outlet, keeping drink quality consistent, maintaining espresso equipment, and managing daily inventory.",
+    "popularQueriesLabel": "Popular searches:",
+    "categoriesHeading": "Browse by Category",
+    "categoriesSub": "All documents are organized around KopiKini outlet workflows.",
+    "popularHeading": "Most Searched Guides",
+    "popularSub": "References needed every day by baristas and shift supervisors.",
+    "workflowHeading": "Standard Outlet Operating Flow",
+    "workflowSub": "Overview of the five core stages from morning setup to closing shift.",
+    "onboardingCtaTitle": "New to KopiKini partnership?",
+    "onboardingCtaDesc": "Use the interactive 4-phase onboarding checklist to track store readiness from permits to grand opening.",
+    "onboardingCtaBtn": "Open Onboarding Checklist",
+    "changelogHeading": "Latest SOP Updates",
+    "changelogSub": "Revision log so every branch stays aligned with the current SOP version.",
+    "stillNeedHelp": "Still need help?",
+    "stillNeedHelpDesc": "Check the FAQ center or submit a ticket to KopiKini Partner Support with your outlet code.",
+    "openFaq": "Browse FAQ Center",
+    "contactSupport": "Escalate to Support",
+    "printSop": "Print SOP",
+    "copyLink": "Copy link",
+    "copied": "Copied",
+    "onThisPage": "On this page",
+    "helpfulQuestion": "Was this guide helpful?",
+    "helpfulYes": "Yes, helpful",
+    "helpfulNo": "Not helpful",
+    "helpfulThanksYes": "Thanks for your feedback. Glad this guide helped your outlet operations.",
+    "helpfulThanksNo": "Thank you. Your feedback helps us improve this documentation.",
+    "previousDoc": "Previous Guide",
+    "nextDoc": "Next Guide",
+    "lastUpdated": "Last updated",
+    "readTime": "min read",
+    "docsIndexTitle": "All Guides & SOPs",
+    "docsIndexDesc": "Complete index of operational SOPs, drink recipes, equipment care, and partner management guides.",
+    "faqTitle": "Structured FAQ Center",
+    "faqDesc": "Quick answers to the questions most frequently asked by franchise partners and branch teams.",
+    "onboardingTitle": "New Partner Onboarding Checklist",
+    "onboardingDesc": "Follow this phased checklist to verify outlet readiness before grand opening. Progress is saved automatically on this device.",
+    "supportTitle": "Support Escalation",
+    "supportDesc": "Before submitting a ticket, relevant guides are automatically suggested so your issue can be resolved faster."
   }
 }

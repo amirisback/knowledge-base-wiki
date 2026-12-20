@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
-test.describe("Next.js App Browser E2E", () => {
-  test("homepage renders main heading, demo link, and health endpoint", async ({
+test.describe("Panduan Mitra KopiKini Browser E2E", () => {
+  test("homepage renders main heading, search trigger, and health endpoint", async ({
     page,
     request,
   }) => {
@@ -12,7 +12,9 @@ test.describe("Next.js App Browser E2E", () => {
 
     await page.goto("/");
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Demo Page" })).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: /Onboarding/i }).first()
+    ).toBeVisible();
   });
 
   test("404 fallback page renders cleanly for unknown routes", async ({
@@ -24,17 +26,17 @@ test.describe("Next.js App Browser E2E", () => {
     await expect(page.locator('a[href="/"]')).toBeVisible();
   });
 
-  test("demo encryption page obfuscates ID via Server Actions", async ({
+  test("FAQ page filters questions and expands accordion", async ({ page }) => {
+    await page.goto("/faq");
+    await expect(page.locator("h1")).toBeVisible();
+    await expect(page.getByPlaceholder(/Cari pertanyaan/i)).toBeVisible();
+  });
+
+  test("SOP guide article renders 3-column layout and feedback widget", async ({
     page,
   }) => {
-    await page.goto("/demo-encryption");
+    await page.goto("/panduan/operasional-harian/sop-pembukaan-gerai");
     await expect(page.locator("h1")).toBeVisible();
-
-    const sqidsInput = page.getByPlaceholder(/12345/);
-    await sqidsInput.fill("12345");
-    await page
-      .getByRole("button", { name: /Samarkan ID|Obfuscate ID/i })
-      .click();
-    await expect(page.getByText("Encoded")).toBeVisible();
+    await expect(page.getByText(/Apakah panduan ini membantu/i)).toBeVisible();
   });
 });

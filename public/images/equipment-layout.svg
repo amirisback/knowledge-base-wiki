@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" fill="none">
+  <rect width="840" height="320" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="28" y="34" fill="#166534" font-family="monospace" font-size="12" font-weight="700">SKEMA TATA LETAK BAR STANDAR (TIPE EXPRESS 3x4M)</text>
+  <text x="812" y="34" text-anchor="end" fill="#64748B" font-family="monospace" font-size="11">SKALA 1:25</text>
+
+  <!-- Back Bar -->
+  <rect x="28" y="54" width="784" height="92" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5" />
+  <text x="44" y="76" fill="#64748B" font-family="monospace" font-size="11" font-weight="700">ZONA PRODUKSI (BELAKANG)</text>
+
+  <rect x="44" y="88" width="160" height="46" rx="8" fill="#DCFCE7" stroke="#166534" stroke-width="1.5" />
+  <text x="124" y="110" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Mesin Espresso</text>
+  <text x="124" y="125" text-anchor="middle" fill="#166534" font-family="monospace" font-size="10">2-Group / 3.5 kW</text>
+
+  <rect x="218" y="88" width="120" height="46" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5" />
+  <text x="278" y="110" text-anchor="middle" fill="#0C4A6E" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Grinder + Knock</text>
+  <text x="278" y="125" text-anchor="middle" fill="#0369A1" font-family="monospace" font-size="10">Jarak &lt; 40 cm</text>
+
+  <rect x="352" y="88" width="144" height="46" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" />
+  <text x="424" y="110" text-anchor="middle" fill="#78350F" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Station Sirup &amp; Susu</text>
+  <text x="424" y="125" text-anchor="middle" fill="#B45309" font-family="monospace" font-size="10">Chiller 2-4 C</text>
+
+  <rect x="510" y="88" width="140" height="46" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" />
+  <text x="580" y="110" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Ice Bin &amp; Blender</text>
+  <text x="580" y="125" text-anchor="middle" fill="#475569" font-family="monospace" font-size="10">Zona Basah</text>
+
+  <rect x="664" y="88" width="132" height="46" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" />
+  <text x="730" y="110" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Sink &amp; Rinser</text>
+  <text x="730" y="125" text-anchor="middle" fill="#475569" font-family="monospace" font-size="10">Filter RO</text>
+
+  <!-- Walkway -->
+  <rect x="28" y="158" width="784" height="36" rx="6" fill="#E2E8F0" fill-opacity="0.45" />
+  <text x="420" y="180" text-anchor="middle" fill="#475569" font-family="monospace" font-size="11">KORIDOR BARISTA — LEBAR MINIMUM 100 CM</text>
+
+  <!-- Front Counter -->
+  <rect x="28" y="206" width="784" height="72" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5" />
+  <rect x="44" y="220" width="210" height="44" rx="8" fill="#DCFCE7" stroke="#166534" stroke-width="1.5" />
+  <text x="149" y="241" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Terminal POS &amp; Kasir</text>
+  <text x="149" y="256" text-anchor="middle" fill="#166534" font-family="monospace" font-size="10">QRIS + Printer Thermal</text>
+
+  <rect x="272" y="220" width="260" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="402" y="241" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Area Sealing &amp; Labeling</text>
+  <text x="402" y="256" text-anchor="middle" fill="#475569" font-family="monospace" font-size="10">Stiker Kode Order + Cup Sealer</text>
+
+  <rect x="550" y="220" width="246" height="44" rx="8" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5" />
+  <text x="673" y="241" text-anchor="middle" fill="#0C4A6E" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Counter Pick-Up &amp; Kurir</text>
+  <text x="673" y="256" text-anchor="middle" fill="#0369A1" font-family="monospace" font-size="10">Terpisah dari Antrean Pesan</text>
+
+  <text x="28" y="302" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">Jalur listrik mesin espresso wajib memakai MCB terpisah 20A dengan grounding standar.</text>
+</svg>

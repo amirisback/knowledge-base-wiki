@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "Panduan Mitra KopiKini",
+    short_name: "KopiKini Docs",
+    description:
+      "Pusat dokumentasi resmi, SOP operasional, FAQ, dan panduan onboarding mitra waralaba KopiKini.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
-    theme_color: "#000000",
+    theme_color: "#166534",
     icons: [
       {
         src: "/icon-192x192.png",

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "phase-1",
+    "stepNumber": 1,
+    "title": "Legalitas, Lokasi & Desain Gerai",
+    "subtitle": "Pastikan dokumen kemitraan, survei lokasi, dan instalasi utilitas dasar telah terverifikasi.",
+    "tasks": [
+      {
+        "id": "onb-1-1",
+        "title": "Tanda tangan Perjanjian Waralaba (SPK) & verifikasi kode gerai",
+        "description": "Pastikan nomor kode gerai resmi (format KK-XXX) sudah aktif di dashboard mitra.",
+        "estimate": "1 hari"
+      },
+      {
+        "id": "onb-1-2",
+        "title": "Finalisasi denah tata letak bar & jalur listrik 20A",
+        "description": "Sesuaikan penempatan mesin espresso, grinder, sink RO, dan area pickup sesuai skema standar.",
+        "estimate": "2 hari",
+        "docHref": "/panduan/peralatan-dan-perawatan/tata-letak-bar-dan-utilitas",
+        "docLabel": "Lihat Skema Tata Letak Bar"
+      },
+      {
+        "id": "onb-1-3",
+        "title": "Instalasi filter air RO dan pengujian awal nilai TDS",
+        "description": "Target TDS air baku berada pada rentang 60–100 ppm sebelum mesin espresso disambungkan.",
+        "estimate": "1 hari"
+      },
+      {
+        "id": "onb-1-4",
+        "title": "Pengurusan NIB, izin domisili gerai, dan aktivasi QRIS merchant",
+        "description": "Unggah bukti pengajuan QRIS ke tim keuangan pusat minimal H-10 pembukaan.",
+        "estimate": "3 hari"
+      }
+    ]
+  },
+  {
+    "id": "phase-2",
+    "stepNumber": 2,
+    "title": "Pengiriman Peralatan & Stok Perdana",
+    "subtitle": "Pengecekan fisik aset mesin, bahan baku awal, serta perlengkapan kemasan.",
+    "tasks": [
+      {
+        "id": "onb-2-1",
+        "title": "Terima & uji nyala mesin espresso, grinder, serta cup sealer",
+        "description": "Periksa tekanan pompa (9 bar), fungsi steam wand, dan segel plastik cup sealer tidak bocor.",
+        "estimate": "1 hari",
+        "docHref": "/panduan/peralatan-dan-perawatan/perawatan-harian-mesin-espresso",
+        "docLabel": "Baca SOP Perawatan Mesin"
+      },
+      {
+        "id": "onb-2-2",
+        "title": "Cek stok starter kit bahan baku & catat tanggal kedaluwarsa",
+        "description": "Susun biji kopi, sirup gula aren, susu UHT, dan cup berdasarkan metode FEFO (First Expired, First Out).",
+        "estimate": "3 jam",
+        "docHref": "/panduan/kasir-stok-dan-mitra/pemesanan-bahan-baku-dan-opname",
+        "docLabel": "Baca SOP Stok & Opname"
+      },
+      {
+        "id": "onb-2-3",
+        "title": "Konfigurasi tablet POS, printer thermal, dan menu cabang",
+        "description": "Lakukan 1 transaksi uji Rp1.000 lalu void untuk memastikan cetak struk dan label stiker normal.",
+        "estimate": "2 jam",
+        "docHref": "/panduan/kasir-stok-dan-mitra/tutup-kasir-dan-rekonsiliasi-pos",
+        "docLabel": "Baca SOP POS & Kasir"
+      },
+      {
+        "id": "onb-2-4",
+        "title": "Pemasangan signage utama, menu board, dan stiker antrean pickup",
+        "description": "Pastikan area kasir dan konter kurir online terpisah jelas agar alur tidak bertumpuk.",
+        "estimate": "4 jam"
+      }
+    ]
+  },
+  {
+    "id": "phase-3",
+    "stepNumber": 3,
+    "title": "Pelatihan Barista & Uji Kalibrasi",
+    "subtitle": "Pastikan seluruh kru gerai lulus sertifikasi dasar sebelum melayani pelanggan umum.",
+    "tasks": [
+      {
+        "id": "onb-3-1",
+        "title": "Latih tim melakukan opening & kalibrasi dial-in espresso pagi",
+        "description": "Seluruh barista wajib mampu menghasilkan ekstraksi 18g → 36g dalam rentang 25–29 detik.",
+        "estimate": "4 jam",
+        "docHref": "/panduan/resep-dan-standar-mutu/kalibrasi-espresso-harian",
+        "docLabel": "Baca SOP Kalibrasi"
+      },
+      {
+        "id": "onb-3-2",
+        "title": "Praktik langsung 5 menu inti (termasuk Kopi Susu Gula Aren)",
+        "description": "Lakukan uji timbang gramasi es batu, sirup, susu, dan shot espresso dengan deviasi maksimal ±2g.",
+        "estimate": "3 jam",
+        "docHref": "/panduan/resep-dan-standar-mutu/standar-resep-kopi-susu-gula-aren",
+        "docLabel": "Baca Resep Standar"
+      },
+      {
+        "id": "onb-3-3",
+        "title": "Simulasi penanganan komplain & prosedur remake minuman",
+        "description": "Uji peran (roleplay) menangani pesanan salah gula, tumpah saat delivery, dan komplain rasa.",
+        "estimate": "1 jam",
+        "docHref": "/panduan/operasional-harian/penanganan-komplain-pelanggan",
+        "docLabel": "Baca SOP Komplain"
+      },
+      {
+        "id": "onb-3-4",
+        "title": "Simulasi backflush kimia & penutupan shift lengkap",
+        "description": "Pastikan kru paham cara merendam portafilter, membersihkan steam wand, dan mencetak Z-Report.",
+        "estimate": "2 jam",
+        "docHref": "/panduan/operasional-harian/sop-penutupan-shift-malam",
+        "docLabel": "Baca SOP Closing"
+      }
+    ]
+  },
+  {
+    "id": "phase-4",
+    "stepNumber": 4,
+    "title": "Soft Opening & Grand Opening",
+    "subtitle": "Peluncuran operasional terukur untuk menjaga kualitas dan kecepatan sejak hari pertama.",
+    "tasks": [
+      {
+        "id": "onb-4-1",
+        "title": "Jalankan soft opening 2 hari bersama pengawasan trainer pusat",
+        "description": "Evaluasi bottleneck antrean bar, kecukupan es batu, serta ketepatan waktu penyajian (< 3 menit).",
+        "estimate": "2 hari"
+      },
+      {
+        "id": "onb-4-2",
+        "title": "Aktifkan profil cabang di aplikasi pesan-antar online & Google Maps",
+        "description": "Perbarui jam buka, foto fasad gerai, dan titik pin lokasi agar akurat bagi kurir.",
+        "estimate": "2 jam"
+      },
+      {
+        "id": "onb-4-3",
+        "title": "Cetak & laminasi kartu ringkas SOP di balik meja bar",
+        "description": "Gunakan fitur Cetak SOP pada dokumen kalibrasi, resep inti, dan prosedur pembukaan gerai.",
+        "estimate": "1 jam",
+        "docHref": "/panduan/operasional-harian/sop-pembukaan-gerai",
+        "docLabel": "Cetak SOP Pembukaan"
+      },
+      {
+        "id": "onb-4-4",
+        "title": "Kirim laporan evaluasi minggu pertama & jadwal PO reguler perdana",
+        "description": "Pastikan PO pertama diajukan sebelum hari Selasa pukul 15:00 WIB untuk menjaga buffer stok.",
+        "estimate": "1 jam",
+        "docHref": "/bantuan",
+        "docLabel": "Hubungi Dukungan Mitra"
+      }
+    ]
+  }
+]

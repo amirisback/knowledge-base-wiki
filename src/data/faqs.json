@@ -1,0 +1,142 @@
+[
+  {
+    "id": "faq-01",
+    "topic": "operasional",
+    "topicLabel": "Operasional",
+    "question": "Berapa batas waktu SLA penyajian satu pesanan minuman?",
+    "answer": "Target SLA penyajian KopiKini adalah maksimal 3 menit untuk pesanan reguler di konter (walk-in) dan 5 menit untuk pesanan agregator online (GoFood/GrabFood/ShopeeFood) saat jam normal. Pada jam sibuk (11:30–13:30 WIB), batas toleransi maksimal 7 menit per struk dengan urutan pengerjaan berdasarkan nomor antrean FIFO.",
+    "relatedCategory": "operasional-harian",
+    "relatedSlug": "sop-pembukaan-gerai",
+    "keywords": ["sla", "waktu saji", "antrean", "pesanan", "menit"]
+  },
+  {
+    "id": "faq-02",
+    "topic": "operasional",
+    "topicLabel": "Operasional",
+    "question": "Bagaimana prosedur jika pelanggan mengajukan komplain rasa terlalu manis atau pahit?",
+    "answer": "Ucapkan permohonan maaf tanpa berdebat, lalu tawarkan pembuatan ulang (remake) gratis di tempat dengan takaran sesuai preferensi pelanggan. Catat transaksi remake tersebut pada menu 'Waste/Remake' di aplikasi POS beserta alasan singkat agar stok tetap akurat dan tidak dianggap selisih kas.",
+    "relatedCategory": "operasional-harian",
+    "relatedSlug": "penanganan-komplain-pelanggan",
+    "keywords": ["komplain", "remake", "manis", "pahit", "refund"]
+  },
+  {
+    "id": "faq-03",
+    "topic": "operasional",
+    "topicLabel": "Operasional",
+    "question": "Apakah gerai wajib buka pada hari libur nasional?",
+    "answer": "Gerai di pusat perbelanjaan (mall) mengikuti jam operasional pengelola gedung. Gerai ruko atau kios mandiri wajib tetap buka dengan jam minimum 09:00–21:00 WIB kecuali saat Hari Raya Idul Fitri (hari pertama) atau telah mendapat persetujuan tertulis dari Area Manager minimal H-7.",
+    "relatedCategory": "operasional-harian",
+    "relatedSlug": "sop-pembukaan-gerai",
+    "keywords": ["libur", "jam buka", "lebaran", "mall", "ruko"]
+  },
+  {
+    "id": "faq-04",
+    "topic": "operasional",
+    "topicLabel": "Operasional",
+    "question": "Berapa selisih kas maksimal yang masih ditoleransi saat tutup shift?",
+    "answer": "Toleransi selisih kas (over/short) adalah Rp5.000 per shift untuk kesalahan kembalian uang receh. Selisih di atas Rp5.000 wajib disertai berita acara rekonsiliasi yang ditandatangani shift leader dan dikirim ke grup keuangan cabang maksimal pukul 10:00 WIB keesokan harinya.",
+    "relatedCategory": "kasir-stok-dan-mitra",
+    "relatedSlug": "tutup-kasir-dan-rekonsiliasi-pos",
+    "keywords": ["selisih", "kas", "tutup shift", "pos", "toleransi"]
+  },
+  {
+    "id": "faq-05",
+    "topic": "stok-logistik",
+    "topicLabel": "Stok & Logistik",
+    "question": "Kapan batas waktu pemesanan (PO) bahan baku ke gudang pusat?",
+    "answer": "Pengajuan Purchase Order (PO) mingguan ditutup setiap hari Selasa pukul 15:00 WIB untuk pengiriman wilayah Jabodetabek (estimasi tiba Kamis) dan setiap Senin pukul 14:00 WIB untuk pengiriman luar pulau. PO darurat di luar jadwal dikenakan biaya ekspedisi khusus yang ditanggung cabang.",
+    "relatedCategory": "kasir-stok-dan-mitra",
+    "relatedSlug": "pemesanan-bahan-baku-dan-opname",
+    "keywords": ["po", "bahan baku", "gudang", "jadwal", "pengiriman"]
+  },
+  {
+    "id": "faq-06",
+    "topic": "stok-logistik",
+    "topicLabel": "Stok & Logistik",
+    "question": "Bagaimana jika biji kopi atau susu datang dalam kondisi kemasan rusak?",
+    "answer": "Foto kondisi kardus dan segel kemasan bersama kurir sebelum menandatangani surat jalan. Tulis catatan kerusakan secara spesifik pada resi pengiriman (jumlah karton/botol), pisahkan barang rusak ke area karantina, lalu ajukan klaim penggantian melalui portal mitra maksimal 1x24 jam setelah barang diterima.",
+    "relatedCategory": "kasir-stok-dan-mitra",
+    "relatedSlug": "pemesanan-bahan-baku-dan-opname",
+    "keywords": ["rusak", "klaim", "kurir", "susu", "kemasan"]
+  },
+  {
+    "id": "faq-07",
+    "topic": "stok-logistik",
+    "topicLabel": "Stok & Logistik",
+    "question": "Bolehkah mitra membeli susu atau sirup dari toko lokal saat stok habis?",
+    "answer": "Penggunaan bahan baku pengganti dari luar distributor resmi dilarang untuk sirup racikan khusus dan biji kopi KopiKini. Khusus susu UHT full cream dan es batu kristal, pembelian darurat sementara diizinkan hanya dengan merek cadangan resmi (tercantum pada lampiran SOP Resep) serta wajib mendapat persetujuan Area Manager.",
+    "relatedCategory": "resep-dan-standar-mutu",
+    "relatedSlug": "standar-resep-kopi-susu-gula-aren",
+    "keywords": ["beli luar", "stok habis", "susu uht", "sirup", "alternatif"]
+  },
+  {
+    "id": "faq-08",
+    "topic": "peralatan",
+    "topicLabel": "Peralatan",
+    "question": "Mengapa tekanan ekstraksi espresso tiba-tiba melebihi 10 bar?",
+    "answer": "Periksa kehalusan gilingan pada grinder terlebih dahulu karena gilingan terlalu halus (choking) adalah penyebab paling umum. Lakukan pembersihan layar shower (group head) dari kerak minyak kopi dan pastikan filter air RO tidak tersumbat. Jika jarum manometer tetap di atas 10 bar tanpa portafilter terpasang, matikan mesin dan hubungi teknisi pusat.",
+    "relatedCategory": "peralatan-dan-perawatan",
+    "relatedSlug": "troubleshooting-mesin-dan-grinder",
+    "keywords": ["tekanan", "bar", "espresso", "choking", "grinder"]
+  },
+  {
+    "id": "faq-09",
+    "topic": "peralatan",
+    "topicLabel": "Peralatan",
+    "question": "Seberapa sering backflush kimia menggunakan deterjen khusus wajib dilakukan?",
+    "answer": "Backflush menggunakan air bersih dilakukan setiap 4 jam selama jam operasional dan saat penutupan. Backflush kimia menggunakan bubuk deterjen espresso (Puly Caff atau setara standar food-grade) wajib dilakukan setiap hari saat closing shift. Jangan pernah meninggalkan residu deterjen di dalam group head semalaman.",
+    "relatedCategory": "peralatan-dan-perawatan",
+    "relatedSlug": "perawatan-harian-mesin-espresso",
+    "keywords": ["backflush", "deterjen", "closing", "mesin", "harian"]
+  },
+  {
+    "id": "faq-10",
+    "topic": "peralatan",
+    "topicLabel": "Peralatan",
+    "question": "Kapan filter air Reverse Osmosis (RO) harus diganti?",
+    "answer": "Ganti cartridge sedimen setiap 3 bulan sekali dan membran karbon setiap 6 bulan sekali, atau lebih cepat bila nilai TDS air baku turun di bawah 40 ppm maupun naik di atas 120 ppm. Catat hasil pengujian TDS mingguan di kartu pemeliharaan mesin yang menempel di sisi samping chiller.",
+    "relatedCategory": "peralatan-dan-perawatan",
+    "relatedSlug": "perawatan-harian-mesin-espresso",
+    "keywords": ["filter ro", "tds", "air", "cartridge", "ganti"]
+  },
+  {
+    "id": "faq-11",
+    "topic": "peralatan",
+    "topicLabel": "Peralatan",
+    "question": "Apa penyebab utama uap steam wand berbau susu gosong dan lemah?",
+    "answer": "Ujung nozzle steam wand tersumbat kerak susu kering akibat lupa membersihkan (purge & wipe) segera setelah proses steaming. Rendam tip nozzle dalam larutan pembersih susu food-grade selama 15 menit setelah shift selesai, bersihkan lubang dengan sikat jarum halus, lalu bilas dengan air panas.",
+    "relatedCategory": "peralatan-dan-perawatan",
+    "relatedSlug": "troubleshooting-mesin-dan-grinder",
+    "keywords": ["steam wand", "nozzle", "susu", "tersumbat", "uap"]
+  },
+  {
+    "id": "faq-12",
+    "topic": "kemitraan-biaya",
+    "topicLabel": "Kemitraan & Biaya",
+    "question": "Bagaimana cara perhitungan biaya royalti bulanan mitra?",
+    "answer": "Biaya royalti sebesar 5% dihitung dari total omzet kotor penjualan (setelah diskon promo resmi pusat, belum termasuk pajak restoran PB1). Invoice tagihan diterbitkan otomatis setiap tanggal 3 bulan berikutnya dengan jatuh tempo pembayaran tanggal 10 melalui Virtual Account resmi KopiKini.",
+    "relatedCategory": "kasir-stok-dan-mitra",
+    "relatedSlug": "kebijakan-audit-dan-kepatuhan-mitra",
+    "keywords": ["royalti", "omzet", "invoice", "jatuh tempo", "biaya"]
+  },
+  {
+    "id": "faq-13",
+    "topic": "kemitraan-biaya",
+    "topicLabel": "Kemitraan & Biaya",
+    "question": "Bolehkah mitra membuat promo harga lokal di media sosial cabang sendiri?",
+    "answer": "Mitra diperbolehkan membuat program promosi lokal (misal diskon tenant sekitar atau bundling sarapan) setelah mengajukan proposal singkat melalui formulir persetujuan Area Manager minimal 5 hari kerja sebelum tayang. Harga menu inti yang tercantum di aplikasi pesan-antar wajib seragam sesuai daftar harga nasional.",
+    "relatedCategory": "kasir-stok-dan-mitra",
+    "relatedSlug": "kebijakan-audit-dan-kepatuhan-mitra",
+    "keywords": ["promo", "diskon", "lokal", "media sosial", "harga"]
+  },
+  {
+    "id": "faq-14",
+    "topic": "kemitraan-biaya",
+    "topicLabel": "Kemitraan & Biaya",
+    "question": "Apa yang dinilai dalam audit mystery shopper dan kunjungan kuartalan?",
+    "answer": "Audit mencakup empat pilar: Kualitas Rasa & Kalibrasi (35%), Kebersihan & Kerapian Bar (25%), Kecepatan & Keramahan Layanan (25%), serta Kepatuhan POS & Dokumen SOP (15%). Cabang dengan skor di bawah 80 wajib menjalankan rencana perbaikan (CAPA) dalam 14 hari kerja.",
+    "relatedCategory": "kasir-stok-dan-mitra",
+    "relatedSlug": "kebijakan-audit-dan-kepatuhan-mitra",
+    "keywords": ["audit", "mystery shopper", "skor", "capa", "kualitas"]
+  }
+]

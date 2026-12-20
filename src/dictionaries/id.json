@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Panduan Mitra KopiKini",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -19,8 +19,8 @@
   },
   "nav": {
     "home": "Beranda",
-    "about": "Tentang",
-    "contact": "Kontak",
+    "about": "Panduan",
+    "contact": "Bantuan CS",
     "menu": "Menu",
     "language": "Bahasa"
   },
@@ -31,28 +31,28 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
-    "templates": "Template",
-    "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "title": "Panduan Mitra KopiKini",
+    "subtitle": "Pusat dokumentasi resmi, SOP operasional, dan onboarding mitra waralaba.",
+    "description": "Temukan jawaban cepat seputar operasional gerai, standar resep, kalibrasi mesin, hingga manajemen stok.",
+    "templates": "Kategori Panduan",
+    "learning": "Checklist Onboarding",
+    "deployNow": "Mulai Onboarding",
+    "documentation": "Lihat Semua SOP"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "Panduan Mitra KopiKini",
+    "description": "Pusat dokumentasi resmi, SOP operasional, FAQ, dan panduan onboarding mitra waralaba KopiKini."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, dokumen atau halaman panduan yang Anda cari tidak tersedia atau telah dipindahkan.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} KopiKini Franchise Operations. Semua hak dilindungi.",
+    "madeWith": "Portal dokumentasi internal mitra"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
@@ -74,5 +74,55 @@
     "errorInvalidNumber": "Silakan masukkan angka positif yang valid.",
     "errorEmptyText": "Teks tidak boleh kosong.",
     "success": "Sukses!"
+  },
+  "wiki": {
+    "brandName": "Panduan Mitra KopiKini",
+    "brandShort": "KopiKini Docs",
+    "navDocs": "Panduan & SOP",
+    "navFaq": "FAQ",
+    "navOnboarding": "Onboarding",
+    "navSupport": "Bantuan CS",
+    "searchPlaceholder": "Cari panduan, kode SOP, resep, atau FAQ...",
+    "searchTrigger": "Cari panduan...",
+    "heroEyebrow": "Pusat Dokumentasi Resmi Mitra",
+    "heroTitle": "Temukan SOP & panduan operasional gerai lebih cepat.",
+    "heroSubtitle": "Referensi lengkap untuk membuka gerai, menjaga konsistensi rasa, merawat mesin espresso, dan mengelola stok harian tanpa harus menunggu balasan CS.",
+    "popularQueriesLabel": "Pencarian populer:",
+    "categoriesHeading": "Jelajahi Berdasarkan Kategori",
+    "categoriesSub": "Seluruh dokumen disusun berdasarkan alur kerja gerai KopiKini.",
+    "popularHeading": "Panduan Paling Sering Dicari",
+    "popularSub": "Referensi yang paling dibutuhkan kru barista dan manajer shift setiap hari.",
+    "workflowHeading": "Alur Standar Operasional Gerai",
+    "workflowSub": "Ringkasan lima tahap inti dari persiapan pembukaan hingga penutupan shift malam.",
+    "onboardingCtaTitle": "Baru bergabung sebagai mitra KopiKini?",
+    "onboardingCtaDesc": "Gunakan checklist onboarding interaktif 4 fase untuk memantau progres persiapan gerai dari legalitas hingga grand opening.",
+    "onboardingCtaBtn": "Buka Checklist Onboarding",
+    "changelogHeading": "Pembaruan SOP Terbaru",
+    "changelogSub": "Catatan revisi dokumen operasional agar seluruh cabang selalu menggunakan versi terbaru.",
+    "stillNeedHelp": "Belum menemukan jawaban yang sesuai?",
+    "stillNeedHelpDesc": "Periksa daftar FAQ atau kirim tiket ke tim Dukungan Mitra KopiKini dengan menyertakan kode gerai Anda.",
+    "openFaq": "Lihat Pusat FAQ",
+    "contactSupport": "Eskalasi ke CS",
+    "printSop": "Cetak SOP",
+    "copyLink": "Salin tautan",
+    "copied": "Tersalin",
+    "onThisPage": "Di halaman ini",
+    "helpfulQuestion": "Apakah panduan ini membantu?",
+    "helpfulYes": "Ya, membantu",
+    "helpfulNo": "Belum membantu",
+    "helpfulThanksYes": "Terima kasih atas masukan Anda. Senang panduan ini memudahkan operasional gerai.",
+    "helpfulThanksNo": "Terima kasih. Masukan Anda membantu tim kami menyempurnakan dokumen ini.",
+    "previousDoc": "Panduan Sebelumnya",
+    "nextDoc": "Panduan Berikutnya",
+    "lastUpdated": "Terakhir diperbarui",
+    "readTime": "menit baca",
+    "docsIndexTitle": "Semua Panduan & SOP",
+    "docsIndexDesc": "Indeks lengkap seluruh dokumen operasional, resep standar, perawatan peralatan, dan manajemen mitra KopiKini.",
+    "faqTitle": "Pusat FAQ Terstruktur",
+    "faqDesc": "Jawaban cepat atas pertanyaan yang paling sering diajukan oleh mitra dan tim gerai.",
+    "onboardingTitle": "Checklist Onboarding Mitra Baru",
+    "onboardingDesc": "Ikuti daftar periksa bertahap ini untuk memastikan kesiapan gerai Anda sebelum grand opening. Progres tersimpan otomatis di perangkat ini.",
+    "supportTitle": "Eskalasi Bantuan CS",
+    "supportDesc": "Sebelum mengirim tiket, sistem akan menyarankan panduan terkait agar kendala Anda dapat terselesaikan lebih cepat secara mandiri."
   }
 }
